@@ -1,0 +1,6 @@
+.bg-image{
+    background-image: url("../../../public/assets/bg-shadow.png");
+    background-size: cover;
+    background-color: black;
+    color: white;
+}

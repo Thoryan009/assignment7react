@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "player_image": "https://randomuser.me/api/portraits/men/11.jpg",
+    "name": "Virat Kohli",
+    "country": "India",
+    "flag": "https://flagcdn.com/in.svg",
+    "role": "Batsman",
+    "batting_style": "Right-hand Bat",
+    "price": 2200000
+  },
+  {
+    "id": 2,
+    "player_image": "https://randomuser.me/api/portraits/men/12.jpg",
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "flag": "https://flagcdn.com/pk.svg",
+    "role": "Batsman",
+    "batting_style": "Right-hand Bat",
+    "price": 1800000
+  },
+  {
+    "id": 3,
+    "player_image": "https://randomuser.me/api/portraits/men/13.jpg",
+    "name": "Ben Stokes",
+    "country": "England",
+    "flag": "https://flagcdn.com/gb-eng.svg",
+    "role": "All-rounder",
+    "batting_style": "Left-hand Bat",
+    "price": 2500000
+  },
+  {
+    "id": 4,
+    "player_image": "https://randomuser.me/api/portraits/men/14.jpg",
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "flag": "https://flagcdn.com/af.svg",
+    "role": "Bowler",
+    "batting_style": "Right-hand Bat",
+    "price": 1700000
+  },
+  {
+    "id": 5,
+    "player_image": "https://randomuser.me/api/portraits/men/15.jpg",
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "flag": "https://flagcdn.com/bd.svg",
+    "role": "All-rounder",
+    "batting_style": "Left-hand Bat",
+    "price": 2100000
+  },
+  {
+    "id": 6,
+    "player_image": "https://randomuser.me/api/portraits/men/16.jpg",
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "flag": "https://flagcdn.com/nz.svg",
+    "role": "Batsman",
+    "batting_style": "Right-hand Bat",
+    "price": 1900000
+  },
+  {
+    "id": 7,
+    "player_image": "https://randomuser.me/api/portraits/men/17.jpg",
+    "name": "Mitchell Starc",
+    "country": "Australia",
+    "flag": "https://flagcdn.com/au.svg",
+    "role": "Bowler",
+    "batting_style": "Left-hand Bat",
+    "price": 2300000
+  },
+  {
+    "id": 8,
+    "player_image": "https://randomuser.me/api/portraits/men/18.jpg",
+    "name": "Jos Buttler",
+    "country": "England",
+    "flag": "https://flagcdn.com/gb-eng.svg",
+    "role": "Batsman",
+    "batting_style": "Right-hand Bat",
+    "price": 2000000
+  },
+  {
+    "id": 9,
+    "player_image": "https://randomuser.me/api/portraits/men/19.jpg",
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "flag": "https://flagcdn.com/nz.svg",
+    "role": "Bowler",
+    "batting_style": "Right-hand Bat",
+    "price": 1600000
+  },
+  {
+    "id": 10,
+    "player_image": "https://randomuser.me/api/portraits/men/20.jpg",
+    "name": "Hardik Pandya",
+    "country": "India",
+    "flag": "https://flagcdn.com/in.svg",
+    "role": "All-rounder",
+    "batting_style": "Right-hand Bat",
+    "price": 2400000
+  }
+]
